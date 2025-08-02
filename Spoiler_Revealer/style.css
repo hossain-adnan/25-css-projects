@@ -1,0 +1,22 @@
+:root {
+    font-family: sans-serif;
+    --spoiler-color: rgb(86, 86, 86);
+}
+
+.post {
+    background-color: lightgrey;
+    padding: 1em;
+    margin-bottom: 1em;
+    border-radius: .5em;
+}
+
+.spoiler {
+    background-color: var(--spoiler-color);
+    color: var(--spoiler-color);
+    transition: all .5s ease-in;
+}
+
+.spoiler:hover {
+    background-color: initial;
+    color: initial;
+}
